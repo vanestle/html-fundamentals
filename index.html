@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Fundamentals</title>
+</head>
+
+<body>
+
+  <!-- HEADER & NAV (Semantic) -->
+  <header>
+    <h1>HTML Fundamentals</h1>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#lists">Lists</a> |
+      <a href="#form">Form</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT (Semantic) -->
+  <main>
+
+    <!-- SECTION: Basic Tags -->
+    <section id="about">
+      <h2>About This Page</h2>
+      <h3>Introduction to HTML</h3>
+      <p>HTML stands for HyperText Markup Language. It is the standard language used to create and structure content on the web.</p>
+      <p>This page demonstrates the use of basic HTML tags, forms, and semantic elements.</p>
+      <br>
+      <p>Line breaks and horizontal rules help organize content visually.</p>
+      <hr>
+    </section>
+
+    <!-- ARTICLE: Lists & Links -->
+    <article id="lists">
+      <h2>Lists and Links</h2>
+
+      <h3>Ordered List</h3>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Node.js</li>
+      </ol>
+
+      <h3>Unordered List</h3>
+      <ul>
+        <li>Frontend Development</li>
+        <li>Backend Development</li>
+        <li>Database Management</li>
+        <li>Version Control (Git)</li>
+      </ul>
+
+      <h3>Useful Link</h3>
+      <p>Learn more at: <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></p>
+
+      <hr>
+    </article>
+
+    <!-- SECTION: Form -->
+    <section id="form">
+      <h2>Registration Form</h2>
+
+      <form>
+        <!-- Text Input -->
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+        <!-- Email Input -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        <!-- Password Input -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter your password"><br><br>
+
+        <!-- Radio Button -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <!-- Checkbox -->
+        <label>Interests:</label><br>
+        <input type="checkbox" id="frontend" name="interest" value="frontend">
+        <label for="frontend">Frontend</label><br>
+        <input type="checkbox" id="backend" name="interest" value="backend">
+        <label for="backend">Backend</label><br>
+        <input type="checkbox" id="database" name="interest" value="database">
+        <label for="database">Database</label><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (Semantic) -->
+  <footer>
+    <hr>
+    <p>HTML Fundamentals Lab &copy; 2025. Built for learning purposes.</p>
+  </footer>
+
+</body>
+
+</html>
